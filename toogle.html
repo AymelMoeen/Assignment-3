@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Toggle Two Images</title>
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      transition: background-image 0.5s;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button onclick="toggleBg()">Toggle Background</button>
+
+  <script>
+    let toggle = true;
+
+    function toggleBg() {
+      if (toggle) {
+        document.body.style.backgroundImage = "url('bg1.jpg')";
+      } else {
+        document.body.style.backgroundImage = "url('bg2.jpg')";
+      }
+      toggle = !toggle;
+    }
+  </script>
+
+</body>
+</html>
